@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nav link ex</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .logo{
+            width: 150px;
+            height: 55px;
+            padding-right: 500px;
+        } 
+        .container{
+            border: 2px solid;
+             background-color: rgb(125, 224, 125);
+            display: flex;
+            border: 0;
+        }
+        .item{
+            font-weight: bolder;
+            font-size: 20px;
+            text-decoration: none;
+            color: black;
+            margin-top: 15px;
+            margin-right: 27px;
+        }
+        .nav a:hover{
+            color:chocolate;
+        }
+        @media (max-width:700px) {
+            .nav .container .item{
+                display:none ;
+            }
+            .nav .bar .line{
+                width: 36px;
+                height: 5px;
+                background-color:white;
+                margin-right: 15px;
+                margin-bottom: 5px;
+                display: block;
+            }
+            .nav .bar .on{
+                margin-top: 13px;
+            }
+
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <div class="container">
+        <img  class="logo" src="./image2/logo.png" alt="">
+        
+         <a class="item" href=""><i class="fa-solid fa-house" style="color: black;"></i> Home</a>
+         <a class="item" href=""><i class="fa-solid fa-graduation-cap" style="color: black;"></i>  Courses</a>
+         <a class="item" href=""><i class="fa-solid fa-circle-info" style="color: black;"></i>  About</a>
+         <a class="item" href=""><i class="fa-solid fa-briefcase" style="color: black;"></i> Placements</a> 
+         <a class="item" href=""><i class="fa-solid fa-address-book" style="color:black;"></i>Contact</a>
+
+        <div class="bar">
+            <span class="line on"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </div>
+        </div>
+    </nav>
+</body>
+</html>
